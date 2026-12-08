@@ -1,0 +1,1 @@
+# absolute-uninstaller-windows-uninstaller
